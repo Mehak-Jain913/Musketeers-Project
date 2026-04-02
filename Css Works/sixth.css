@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #000;
+}
+
+.logo {
+  font-size: 24px;
+  color: white;
+}
+
+.logo .t {
+  color: white;
+  font-weight: bold;
+}
+
+.logo .prime {
+  color: #8bf;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+nav ul li a.active {
+  background: green;
+  padding: 5px 15px;
+  border-radius: 8px;
+  color: white;
+}
+
+.contact-btn {
+  background: #1e1e2f;
+  padding: 8px 15px;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 0 8px #ccc;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.hero-text {
+  max-width: 55%;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  color: #cfdfff;
+  margin-bottom: 0;
+}
+
+.hero-text h2 {
+  font-size: 30px;
+  margin-top: 5px;
+}
+
+.blue {
+  color: #a9cfff;
+}
+
+.red {
+  color: salmon;
+}
+
+.hero-text p {
+  font-size: 16px;
+  color: #e0e0e0;
+  margin: 20px 0;
+}
+
+.hero-text p .capital {
+  font-size: 20px;
+  color: red;
+  font-weight: bold;
+}
+
+.hero-text p .highlight {
+  color: yellow;
+}
+
+.buttons {
+  margin: 20px 0;
+}
+
+.btn {
+  background: #e0f7ff;
+  color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-right: 15px;
+  border-radius: 15px;
+  font-weight: bold;
+}
+
+.socials {
+  margin-top: 20px;
+}
+
+.socials a {
+  margin-right: 20px;
+  color: #cfdfff;
+  font-size: 22px;
+}
+
+.hero-img {
+  position: relative;
+}
+
+.circle {
+  width: 200px;
+  height: 200px;
+  border: 20px solid #00bfff;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+}
+
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

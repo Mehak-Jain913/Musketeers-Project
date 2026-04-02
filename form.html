@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+  </head>
+  <body style="background-color: #bde0fe">
+    <form action=""style="width:50vw;height:50vh;">
+      <fieldset style="border: 2px solid black; background-color: #a2d2ff">
+        <legend style="color: black; text-align: center">
+          <h1>
+            <b>Student Registration Form</b>
+          </h1>
+        </legend>
+        <h3>
+          Username :
+          <input type="text" placeholder="Username" name="Username" required />
+        </h3>
+
+        <h3>
+          Email :
+          <input type="email" placeholder="Email" name="Email" required />
+        </h3>
+
+        <h3>
+          Set Password :
+          <input
+            type="password"
+            placeholder="Password"
+            name="password"
+            required
+          />
+        </h3>
+
+        <h3>
+          Phone No :
+          <input
+            type="number"
+            placeholder="Phone No"
+            name="Phone No"
+            required
+          />
+        </h3>
+
+        <h3>Address : <textarea rows="5" cols="20"></textarea></h3>
+        <hr />
+
+        <h3>Gender :</h3>
+        Male<input type="radio" name="gender" checked /> &nbsp; Female<input
+          type="radio"
+          name="gender"
+        />
+        <h3>Upload Photo: <input type="file" /></h3>
+        <hr />
+        <h3>
+          Choose Your City :
+          <select>
+            <!--size="2" multiple-->
+            <option value="Indore" selected>Indore</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Banglore">Banglore</option>
+            <option value="Pune" disabled>Pune</option>
+            <option value="Guna" disabled>Guna</option>
+          </select>
+        </h3>
+
+        <h3>Degree :</h3>
+        <input type="checkbox" value="Btech" checked />Btech <br />
+        <input type="checkbox" value="Bsc" />Bsc <br />
+        <input type="checkbox" value="Bcom" />Bcom <br />
+        <input type="checkbox" value="BA" />BA <br />
+        <input type="checkbox" value="Bca" />Bca <br />
+
+        <h3>
+          Choose Your Branch If Btech :
+          <select>
+            <option value="CSE" selected>CSE</option>
+            <option value="CSIT">CSIT</option>
+            <option value="AIML">AIML</option>
+            <option value="DS">DS</option>
+            <option value="BIOTECKNOLOGY" disabled>BIOTECKNOLOGY</option>
+            <option value="CYBER SECURITY" disabled>CYBER SECURITY</option>
+          </select>
+        </h3>
+        <br />
+
+        <input
+          type="submit"
+          value="Submit"
+          style="height: 40px; width: 80px; background-color: yellow"
+        />&nbsp;
+        <input
+          type="reset"
+          value="Reset"
+          style="height: 40px; width: 90px; background-color: #f4a261"
+        />
+      </fieldset>
+    </form>
+  </body>
+</html>

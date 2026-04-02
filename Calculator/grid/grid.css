@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent{
+    border: 2px solid red;
+    height: 100vh;
+
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 2fr; */
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr 1fr 2fr;
+    gap: 1rem;
+}
+
+.childs{
+    border: 2px solid blue;
+}
+
+#child-9{
+    grid-column-start: 3;
+    grid-column-end: 4;
+
+    grid-row-start: 3;
+    grid-row-end: 5;
+}
+
+#child-10{
+    grid-column-start: 1;
+    grid-column-end: 3;
+}

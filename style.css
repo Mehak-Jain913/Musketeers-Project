@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+#navbar {
+  height: 60px;
+  background-color: #0f1111;
+  padding-top: 10px;
+}
+#logo {
+  color: #f08804;
+  font-size: 25px;
+  margin-left: 20px;
+}
+button {
+  background-color: #f08804;
+}
+a {
+  margin-right: 260px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+

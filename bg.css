@@ -1,0 +1,34 @@
+section{
+    border: 2px solid palevioletred;
+    margin: 2rem;
+    padding: 1rem;
+}
+
+div{
+    border: 2px solid black;
+    display: inline-block;
+    height: 10rem;
+    width: 45%;
+    margin: 1rem;
+}
+
+#Solid{
+    background-color: darkslategray;
+}
+
+#Image{
+    background: url(https://krakenwargames.com/media/image/product/3666/md/deep-blue-bg.jpg) no-repeat center center/cover ;
+}
+
+#Linear{
+    background: linear-gradient(to right, teal, black);
+    /* background: linear-gradient( 45deg, teal, black); */
+}
+
+#Radial{
+    background: radial-gradient(teal, black);
+}
+
+#Conic{
+    background: conic-gradient(from 90deg,teal, black); 
+}

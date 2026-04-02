@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src='https://kit.fontawesome.com/ac6bf4de74.js' crossorigin='anonymous'></script>'
+    <link rel="stylesheet" href="/calc.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="calc">
+        <div class="displays">
+            <input type="text" id="input">
+            <input type="text" id="result">
+        </div>
+        <div class="advBtns">
+            <button onclick="clearAll()">AC</button>
+            <button onclick="backspace()">Backspace</button>
+            <button onclick="toggle()">History</button>
+        </div>
+
+        <div class="btns" id="btn_container">
+            <input type="button" value="1" class="btn">
+            <input type="button" value="2" class="btn">
+            <input type="button" value="3" class="btn">
+            <input type="button" value="+" class="btn op">
+
+            
+            <input type="button" value="4" class="btn">
+            <input type="button" value="5" class="btn">
+            <input type="button" value="6" class="btn">
+            <input type="button" value="-" class="btn op">
+
+            <input type="button" value="7" class="btn">
+            <input type="button" value="8" class="btn">
+            <input type="button" value="9" class="btn">
+            <input type="button" value="*" class="btn op">
+
+            <input type="button" value="." class="btn">
+            <input type="button" value="0" class="btn">
+            <input type="button" value="=" id="equal" onclick="Calc()">
+            <input type="button" value="/" class="btn op">
+        </div>
+
+        <div id="history_container">
+            <h1 class="emptyMsg">No History Yet!</h1>
+        </div>
+        <button onclick="clearHistory()">Clear History</button>
+    </div>
+</body>
+
+<script src="./calc.js"></script>
+
+</html>
